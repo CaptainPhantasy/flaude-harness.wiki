@@ -12,5 +12,6 @@
 * [[Doctor diagnostics|Doctor-Diagnostics]]
 
 ### Releases
+* [[Release 1.0.5|RELEASE-1.0.5]]
 * [[Release 1.0.4|RELEASE-1.0.4]]
 * [[Release 1.0.3|RELEASE-1.0.3]]
